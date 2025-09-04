@@ -1,0 +1,1760 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>Globex HTML-5 Template | Contact</title>
+<!-- Stylesheets -->
+<link href="css/bootstrap.css" rel="stylesheet">
+<link href="css/style.css" rel="stylesheet">
+<link href="css/responsive.css" rel="stylesheet">
+
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800;900&family=Nunito+Sans:wght@300;600;700;800;900&display=swap" rel="stylesheet">
+
+<!-- Color Switcher Mockup -->
+<link href="css/color-switcher-design.css" rel="stylesheet">
+
+<!-- Color Themes -->
+<link id="theme-color-file" href="css/color-themes/default-theme.css" rel="stylesheet">
+
+<link rel="shortcut icon" href="images/favicon.png" type="image/x-icon">
+<link rel="icon" href="images/favicon.png" type="image/x-icon">
+
+<!-- Responsive -->
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=0">
+
+<!--[if lt IE 9]><script src="https://cdnjs.cloudflare.com/ajax/libs/html5shiv/3.7.3/html5shiv.js"></script><![endif]-->
+<!--[if lt IE 9]><script src="js/respond.js"></script><![endif]-->
+</head>
+<style>
+    @keyframes blink {
+        50% { opacity: 0; }
+    }
+    .blinking {
+        animation: blink 1s infinite;
+    }
+	body {
+		overflow-x: hidden;
+	}
+	
+	
+</style>
+
+
+<style>.call-to-action-section {
+    position: relative;
+    background: linear-gradient(45deg, #007bff, #001f3f); /* Gradient Background */
+    padding: 1px 0px;
+    overflow: hidden;
+    text-align: center;
+    color: white;
+}
+
+.call-to-action-section h2 {
+    font-size: 36px;
+    font-weight: bold;
+}
+
+
+
+/* Wave Effect */
+.wave-container {
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+    height: 100px;
+    overflow: hidden;
+}
+
+.waves {
+    width: 100%;
+    height: 100%;
+}
+
+.wave-animation use {
+    animation: moveWaves 4s infinite linear;
+}
+
+@keyframes moveWaves {
+    0% {
+        transform: translateX(0);
+    }
+    100% {
+        transform: translateX(90px);
+    }
+}
+</style>
+  
+<style>.text-color-purplegradient {
+	background-color: var(#7a59cf);
+	background-image: linear-gradient(var(#7a59cf));
+	-webkit-text-fill-color: #7a59cf;
+	-webkit-background-clip: text;
+	background-clip: text;
+}</style>
+  
+  <style>
+   
+    .wave-container {
+		position: relative;
+		overflow: hidden;
+		width: 100%;
+		height: 100px; /* Try a smaller height */
+		margin-bottom: 0;
+		padding-bottom: 0;
+	  }
+	
+	
+	
+	
+	  svg.waves {
+		width: 100%;
+		height: 100%;
+		display: block;
+		position: absolute;
+		bottom: 0;
+		left: 0;
+		margin-bottom: 0;
+	  }
+	
+	  
+	  @keyframes scrollLeft {
+		0% {
+		  transform: translateX(0);
+		}
+		100% {
+		  transform: translateX(-50%); /* Only move by half the content to ensure smooth looping */
+		}
+	  }
+	  
+	  .scroll-content {
+		display: flex;
+		width:max-content;
+		position:relative;
+		left:0;
+		animation: scrollLeft 5s linear infinite;
+		flex-shrink:0;
+		
+	  }
+	  
+	  .carousel-outer {
+		overflow: hidden;
+		position:relative;
+		width:100%;
+	  }
+</style>
+
+</head>
+
+
+<body class="hidden-bar-wrapper">
+	
+<!-- <style>/* Set a fixed background color for the card */
+	.service-block .inner-box::before {
+		background: hwb(218 41% 22%) !important; /* Your desired fixed color */
+		opacity: 1 !important;
+		transition: none !important;
+		
+	}
+	
+	
+	</style> -->
+	
+	
+<div class="page-wrapper">
+ 	
+    <!-- Preloader -->
+    <div class="preloader"></div>
+ 	
+ 	<!-- Main Header-->
+	 <header class="main-header header-style-one">
+    	
+		<!-- Header Top -->
+        <div class="header-top">
+            <div class="auto-container">
+                <div class="clearfix">
+					<!-- Top Left -->
+					<div class="top-left">
+						<!-- Info List -->
+						<ul class="info-list">
+							<li><a href="mailto:info@webmail.com"><span class="icon flaticon-email"></span> info@ideaux.in</a></li>
+							<li><a href="tel:786-875-864-75"><span class="icon flaticon-telephone"></span>+91 9629536388</a></li>
+						</ul>
+					</div>
+					
+					<!-- Top Right -->
+                    <div class="top-right pull-right">
+						<!-- Social Box -->
+						<ul class="social-box">
+							<li><a href="#" class="fa fa-facebook-f"></a></li>
+							<li><a href="#" class="fa fa-twitter"></a></li>
+							<li><a href="#" class="fa fa-dribbble"></a></li>
+							<li><a href="#" class="fa fa-google"></a></li>
+						</ul>
+                    </div>
+					
+                </div>
+            </div>
+        </div>
+		
+		<!--Header-Upper-->
+        <div class="header-upper">
+        	<div class="auto-container clearfix">
+            	
+				<div class="pull-left logo-box">
+					<div class="logo"><a href="index.html"><img src="images/logo.png" alt="" title=""></a></div>
+				</div>
+				
+				<div class="nav-outer clearfix">
+					<!--Mobile Navigation Toggler-->
+					<div class="mobile-nav-toggler"><span class="icon flaticon-menu"></span></div>
+					<!-- Main Menu -->
+					<nav class="main-menu navbar-expand-md">
+						<div class="navbar-header">
+							<!-- Toggle Button -->    	
+							<button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+								<span class="icon-bar"></span>
+								<span class="icon-bar"></span>
+								<span class="icon-bar"></span>
+							</button>
+						</div>
+						
+						<div class="navbar-collapse collapse clearfix" id="navbarSupportedContent">
+							<ul class="navigation clearfix">
+								<li><a href="index.html">Home</a></li> 
+									<!-- <ul>
+										<li class="dropdown"><a href="#">Home Pages</a>
+											<ul>
+												<li><a href="index.html">Home Page 01</a></li>
+												<li><a href="index-2.html">Home Page 02</a></li>
+												<li><a href="index-3.html">Home Page 03</a></li>
+											</ul>
+										</li>
+										<li class="dropdown"><a href="#">Header styles</a>
+											<ul>
+												<li><a href="index.html">Header Style 01</a></li>
+												<li><a href="index-2.html">Header Style 02</a></li>
+												<li><a href="index-3.html">Header Style 03</a></li>
+												<li><a href="index-4.html">Header Style 04</a></li>
+												<li><a href="index-5.html">Header Style 05</a></li>
+												<li><a href="index-6.html">Header Style 06</a></li>
+											</ul>
+										</li>
+									</ul>
+								</li> -->
+								<li><a href="about.html">About Us</a></li>
+								<!-- <li class="dropdown"><a href="#">About</a>
+									<ul>
+										<li><a href="about.html">About Us</a></li>
+										<li><a href="faq.html">Faq</a></li>
+										<li><a href="price.html">Price</a></li>
+										<li><a href="team.html">Team</a></li>
+										<li><a href="team-detail.html">Team Details</a></li>
+										<li><a href="testimonial.html">Testimonial</a></li>
+										<li><a href="comming-soon.html">Comming Soon</a></li>
+									</ul>
+								</li> -->
+								<li><a href="services.html">Services</a></li>
+								<!-- <li class="dropdown"><a href="#">Services</a>
+									<ul>
+										
+										<li><a href="services-detail.html">Services Detail</a></li>
+									</ul>
+								</li> -->
+								<li><a href="projects.html">Projects</a></li>
+								<!-- <li class="current dropdown"><a href="#">Projects</a>
+									<ul>
+										
+										<li><a href="projects-detail.html">Projects Detail</a></li>
+									</ul>
+								</li> -->
+								<!-- <li class="dropdown"><a href="#">Shop</a>
+									<ul>
+										<li><a href="shop.html">Our Products</a></li>
+										<li><a href="shop-single.html">Product Single</a></li>
+										<li><a href="shopping-cart.html">Shopping Cart</a></li>
+										<li><a href="checkout.html">Checkout</a></li>
+										<li><a href="account.html">Account</a></li>
+									</ul>
+								</li>
+								<li class="dropdown"><a href="#">Blog</a>
+									<ul>
+										<li><a href="blog.html">Our Blog</a></li>
+										<li><a href="blog-classic.html">Blog Classic</a></li>
+										<li><a href="news-detail.html">Blog Single</a></li>
+										<li><a href="not-found.html">Not Found</a></li>
+									</ul>
+								</li> -->
+								<li><a href="contact.html">Contact us</a></li>
+							</ul>
+						</div>
+					</nav>
+					
+					<!-- Main Menu End-->
+					<div class="outer-box clearfix">
+					
+						<!-- Cart Box -->
+						<!-- <div class="cart-box">
+							<div class="dropdown">
+								<button class="cart-box-btn dropdown-toggle" type="button" id="dropdownMenu1" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false"><span class="flaticon-shopping-bag-1"></span><span class="total-cart">2</span></button>
+								<div class="dropdown-menu pull-right cart-panel" aria-labelledby="dropdownMenu1">
+
+									<div class="cart-product">
+										<div class="inner">
+											<div class="cross-icon"><span class="icon fa fa-remove"></span></div>
+											<div class="image"><img src="images/resource/post-thumb-1.jpg" alt="" /></div>
+											<h3><a href="shop-single.html">Flying Ninja</a></h3>
+											<div class="quantity-text">Quantity 1</div>
+											<div class="price">$99.00</div>
+										</div>
+									</div>
+									<div class="cart-product">
+										<div class="inner">
+											<div class="cross-icon"><span class="icon fa fa-remove"></span></div>
+											<div class="image"><img src="images/resource/post-thumb-2.jpg" alt="" /></div>
+											<h3><a href="shop-single.html">Patient Ninja</a></h3>
+											<div class="quantity-text">Quantity 1</div>
+											<div class="price">$99.00</div>
+										</div>
+									</div>
+									<div class="cart-total">Sub Total: <span>$198</span></div>
+									<ul class="btns-boxed">
+										<li><a href="shoping-cart.html">View Cart</a></li>
+										<li><a href="checkout.html">CheckOut</a></li>
+									</ul>
+
+								</div>
+							</div>
+						</div> -->
+						
+						<!-- Search Btn -->
+						<div class="search-box-btn search-box-outer"><span class="icon fa fa-search"></span></div>
+						
+						<!-- Nav Btn -->
+						<div class="nav-btn navSidebar-button"><span class="icon flaticon-menu-2"></span></div>
+						
+						<!-- Quote Btn -->
+						<div class="btn-box">
+							<a href="contact.html" class="theme-btn btn-style-one"><span class="txt">Free Consulting</span></a>
+						</div>
+							
+					</div>
+				</div>
+				
+            </div>
+        </div>
+        <!--End Header Upper-->
+        
+		<!-- Sticky Header  -->
+        <div class="sticky-header">
+            <div class="auto-container clearfix">
+                <!--Logo-->
+                <div class="logo pull-left">
+                    <a href="index.html" title=""><img src="images/logo-small.png" alt="" title=""></a>
+                </div>
+                <!--Right Col-->
+                <div class="pull-right">
+                    <!-- Main Menu -->
+                    <nav class="main-menu">
+                        <!--Keep This Empty / Menu will come through Javascript-->
+                    </nav><!-- Main Menu End-->
+					
+					<!-- Main Menu End-->
+					<div class="outer-box clearfix">
+					
+						<!-- Cart Box -->
+						<!-- <div class="cart-box">
+							<div class="dropdown">
+								<button class="cart-box-btn dropdown-toggle" type="button" id="dropdownMenu2" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false"><span class="flaticon-shopping-bag-1"></span><span class="total-cart">2</span></button>
+								<div class="dropdown-menu pull-right cart-panel" aria-labelledby="dropdownMenu2">
+
+									<div class="cart-product">
+										<div class="inner">
+											<div class="cross-icon"><span class="icon fa fa-remove"></span></div>
+											<div class="image"><img src="images/resource/post-thumb-1.jpg" alt="" /></div>
+											<h3><a href="shop-single.html">Flying Ninja</a></h3>
+											<div class="quantity-text">Quantity 1</div>
+											<div class="price">$99.00</div>
+										</div>
+									</div>
+									<div class="cart-product">
+										<div class="inner">
+											<div class="cross-icon"><span class="icon fa fa-remove"></span></div>
+											<div class="image"><img src="images/resource/post-thumb-2.jpg" alt="" /></div>
+											<h3><a href="shop-single.html">Patient Ninja</a></h3>
+											<div class="quantity-text">Quantity 1</div>
+											<div class="price">$99.00</div>
+										</div>
+									</div>
+									<div class="cart-total">Sub Total: <span>$198</span></div>
+									<ul class="btns-boxed">
+										<li><a href="shoping-cart.html">View Cart</a></li>
+										<li><a href="checkout.html">CheckOut</a></li>
+									</ul>
+
+								</div>
+							</div>
+						</div> -->
+						
+						<!-- Search Btn -->
+						<div class="search-box-btn search-box-outer"><span class="icon fa fa-search"></span></div>
+						
+						<!-- Nav Btn -->
+						<div class="nav-btn navSidebar-button"><span class="icon flaticon-menu"></span></div>
+						
+					</div>
+					
+                </div>
+            </div>
+        </div><!-- End Sticky Menu -->
+    
+		<!-- Mobile Menu  -->
+        <div class="mobile-menu">
+            <div class="menu-backdrop"></div>
+            <div class="close-btn"><span class="icon flaticon-multiply"></span></div>
+            
+            <nav class="menu-box">
+                <div class="nav-logo"><a href="index.html"><img src="images/logo.png" alt="" title=""></a></div>
+                <div class="menu-outer"><!--Here Menu Will Come Automatically Via Javascript / Same Menu as in Header--></div>
+            </nav>
+        </div><!-- End Mobile Menu -->
+	
+    </header>
+    <!-- End Main Header -->
+	
+	<!-- Sidebar Cart Item -->
+	<div class="xs-sidebar-group info-group">
+		<div class="xs-overlay xs-bg-black"></div>
+		<div class="xs-sidebar-widget">
+			<div class="sidebar-widget-container">
+				<div class="widget-heading">
+					<a href="#" class="close-side-widget">
+						X
+					</a>
+				</div>
+				<div class="sidebar-textwidget">
+					
+					<!-- Sidebar Info Content -->
+					<div class="sidebar-info-contents">
+						<div class="content-inner">
+							<div class="logo">
+								<a href="index.html"><img src="Frame 55879.png" alt="" /></a>
+							</div>
+							<div class="content-box">
+								<h2>About Us</h2>
+								<p class="text">At IDEAUX, we specialize in custom web solutions and responsive web design, offering result oriented strategies that help your business grow. Our team focuses on user-centered design, scalable digital experiences.<br><br> We are a professional, agile, and open-minded team, committed to delivering the best solutions that fit your business needs and budget. With our round-the-clock support and a flexible pricing model, we ensure you get optimal results tailored to your unique requirements.</p>
+								<a href="#" class="theme-btn btn-style-two"><span class="txt">Consultation</span></a>
+							</div>
+							<div class="contact-info">
+								<h2>Contact Info</h2>
+								<ul class="list-style-one">
+									<li><span class="icon fa fa-location-arrow"></span>Nagercoil,TamilNadu,India</li>
+									<li><span class="icon fa fa-phone"></span>+91 9629536388</li>
+									<li><span class="icon fa fa-envelope"></span>info@ideaux.in</li>
+									<li><span class="icon fa fa-clock-o"></span>Week Days: 09:00 to 18:00 Sunday: Closed</li>
+								</ul>
+							</div>
+							<!-- Social Box -->
+							<ul class="social-box">
+								<li class="facebook"><a href="#" class="fa fa-facebook-f"></a></li>
+								<li class="twitter"><a href="#" class="fa fa-twitter"></a></li>
+								<li class="linkedin"><a href="#" class="fa fa-linkedin"></a></li>
+								<li class="instagram"><a href="#" class="fa fa-instagram"></a></li>
+								<li class="youtube"><a href="#" class="fa fa-youtube"></a></li>
+							</ul>
+						</div>
+					</div>
+					
+				</div>
+			</div>
+		</div>
+	</div>
+	<!-- END sidebar widget item -->
+	
+	<!-- Banner Section -->
+    <section class="banner-section">
+		<div class="main-slider-carousel owl-carousel owl-theme">
+            
+            <div class="slide" style="background-image: url(images/background/Caro.jpg)">
+				<div class="patern-layer-one" style="background-image: url(images/main-slider/pattern-1.png)"></div>
+				<div class="patern-layer-two" style="background-image: url(images/main-slider/pattern-2.png)"></div>
+				<div class="auto-container">
+					
+					<!-- Content Column -->
+					<div class="content-column">
+						<div class="inner-column">
+							<div class="patern-layer-three" style="background-image: url(images/main-slider/pattern-3.png)"></div>
+							<!-- <div class="title">IT Business Consulting</div> -->
+							<h1>LETS GROW YOUR BOTTOM LINE <span class=text-color-purplegradient>FASTER</span> 
+								<!-- <br>  is committed to providing businesses of all sizes with high-quality solutions. IdeauxTech enables companies of all sizes to build a solid online presence and experience expansion. -->
+							</h1>
+							<p class="text"> Whether you want to reach new markets, streamline your operations, or improve customer satisfaction, our tailor-made digital solutions will allow you to harness the power of technology to grow your business faster and more sustainably.</p>
+								<a href="about.html" class="theme-btn btn-style-one"><span class="txt">Learn More</span></a>
+							
+						</div>
+					</div>
+					
+				</div>
+			</div>
+			
+			<!-- <div class="slide" style="background-image: url(images/background/Carou.jpg)">
+				<div class="patern-layer-one" style="background-image: url(images/main-slider/pattern-1.png)"></div>
+				<div class="patern-layer-two" style="background-image: url(images/main-slider/pattern-2.png)"></div>
+				<div class="auto-container">
+					
+					<!-- Content Column -->
+					<!-- <div class="content-column">
+						<div class="inner-column">
+							<div class="patern-layer-three" style="background-image: url(images/main-slider/pattern-3.png)"></div>
+							<div class="title">IT Business Consulting</div>
+							<h1>One of the Web design company in nagercoil.</h1>
+							<div class="text">We are 100+ professional software engineers with more than <br> 10 years of experience in delivering superior products.</div>
+							<div class="btns-box">
+								<a href="about.html" class="theme-btn btn-style-one"><span class="txt">Learn More</span></a>
+							</div>
+						</div>
+					</div> -->
+					
+				</div>
+			</div> -->
+			
+			<div class="slide" style="background-image: url(images/background/freepik.jpeg)">
+				<!-- <div class="patern-layer-one" style="background-image: url(images/main-slider/pattern-1.png)"></div> -->
+				<!-- <div class="patern-layer-two" style="background-image: url(images/main-slider/pattern-2.png)"></div> -->
+				<div class="auto-container">
+					
+					<!-- Content Column -->
+					<!-- <div class="content-column">
+						<div class="inner-column">
+							<div class="patern-layer-three" style="background-image: url(images/main-slider/pattern-3.png)"></div>
+							<div class="title">IT Business Consulting</div>
+							<h1>One of the Web design company in nagercoil.</h1>
+							<div class="text">We are 50+ professional software engineers with more than <br> 2 years of experience in delivering superior products.</div>
+							<div class="btns-box">
+								<a href="about.html" class="theme-btn btn-style-one"><span class="txt">Learn More</span></a>
+							</div>
+						</div>
+					</div>
+					 -->
+				</div>
+			</div>
+			
+		</div>
+		
+	</section>
+	<!-- End Banner Section -->
+	
+	<!-- About Section -->
+	<section class="about-section">
+		<div class="auto-container">
+			<!-- Sec Title -->
+			<div class="sec-title">
+				<div class="text text-color-purplegradient"><h2>IdeauxTech</h2></div>
+				<h2>You Can't Use Up Creativity</h2>
+			</div>
+			<div class="row clearfix">
+				
+				<!-- Content Column -->
+				<div class="content-column col-lg-6 col-md-12 col-sm-12">
+					<div class="inner-column">
+						<div class="text">IDEAUXTech is one of the best software companies in Nagercoil, founded in 2022. We provide software development services, leveraging cutting edge technologies web design services for small business to achieve their unique goals with tailored solutions.<br><br>At IDEAUXTech, we specialize in custom web solutions and responsive web design, offering result oriented strategies that help your business grow. Our team focuses on user-centered design, scalable digital experiences.<br><br> We are a professional, agile, and open-minded team, committed to delivering the best solutions that fit your business needs and budget. With our round-the-clock support and a flexible pricing model, we ensure you get optimal results tailored to your unique requirements.</div>
+					
+	<div class="blocks-outer">
+						
+							<!-- Feature Block -->
+							<!-- <div class="feature-block">
+								<div class="inner-box">
+									<div class="icon flaticon-award-1"></div>
+									<h6>Quality First</h6>
+									<div class="feature-text">Striving hard to offer best standard solutions to align with our clients.</div>
+								</div>
+							</div>
+							 -->
+							<!-- Feature Block -->
+							<!-- <div class="feature-block">
+								<div class="inner-box">
+									<div class="icon flaticon-technical-support"></div>
+									<h6>Quick Support</h6>
+									<div class="feature-text">We’ll help you test bold new ideas while sharing your thoughts.</div>
+								</div>
+							</div> -->
+							
+						</div>
+						
+						<!-- <a href="https://www.youtube.com/watch?v=kxPCFljwJws" class="lightbox-image theme-btn btn-style-one"><span class="txt"><i class="play-icon"><img src="images/icons/play-icon.png" alt="" /></i>&ensp; intro Video</span></a> -->
+						
+					</div>
+				</div>
+				
+				<!-- Images Column -->
+				<div class="images-column col-lg-6 col-md-12 col-sm-12">
+					<div class="inner-column" style="background-image: url(images/icons/globe.png)">
+						<div class="pattern-layer" style="background-image: url(images/background/pattern-1.png)"></div>
+						<div class="images-outer parallax-scene-1">
+							<div class="image" data-depth="0.10">
+								<img src="images/background/300.png" alt="" />
+							</div>
+							<div class="image-two" data-depth="0.30">
+								<img src="images/background/153.png" alt="" />
+							</div>
+							<div class="image-three" data-depth="0.20">
+								<img src="images/background/198.png" alt="" />
+							</div>
+							<div class="image-four" data-depth="0.30">
+								<img src="images/115aaa.png" alt="" />
+							</div>
+						</div>
+					</div>
+					<a href="about.html" class="learn"><span class="arrow flaticon-long-arrow-pointing-to-the-right"></span>know More</a>
+				</div>
+				
+			</div>
+		</div>
+	</section>
+	<!-- End About Section -->
+	
+	<!-- Featured Section -->
+	<section class="featured-section">
+		<div class="auto-container">
+			<div class="row clearfix">
+				
+				<!-- Featured Block Two -->
+				<div class="feature-block-two col-lg-6 col-md-12 col-sm-12">
+					<div class="inner-box wow fadeInLeft" data-wow-delay="0ms" data-wow-duration="1500ms" style="background-image: url(images/resource/world.jpg)">
+						<div class="number">5 +</div>
+						<h4>Worldwide Work Pair</h4>
+						<div class="text">Worldwide Work Pair connects you with jobs, partners, and freelancers globally.
+							Work without borders and grow your opportunities today!..</div>
+					</div>
+				</div>
+				
+				<!-- Featured Block Two -->
+				<div class="feature-block-two col-lg-6 col-md-12 col-sm-12">
+					<div class="inner-box wow fadeInRight" data-wow-delay="0ms" data-wow-duration="1500ms" style="background-image: url(images/resource/project/happy.png)">
+						<div class="number">300+</div>
+						<h4>Happy Clients</h4>
+						<div class="text">Thousands of Happy Clients Worldwide! 
+		Seamless connections, successful collaborations, and endless opportunities..</div>
+					</div>
+				</div>
+				
+			</div>
+		</div>
+	</section>
+	<!-- End Featured Section -->
+	
+	<!-- Services Section -->
+	<section class="services-section margin-top">
+		<!-- <div class="pattern-layer" style="background-image: url(images/background/pattern-2.png)"></div> -->
+		<div class="auto-container">
+			<!-- Sec Title -->
+			<div class="sec-title light centered">
+				<div ><h2>Our Works</h2></div>
+				
+				<h2>Explore case studies from companies with similar challenges</h2>
+			</div>
+			<div class="row clearfix">
+				
+				<!-- Service Block -->
+				<div class="service-block col-lg-3 col-md-6 col-sm-12">
+					<div class="inner-box">
+						<div class="icon-box">
+							<!-- <span class="icon flaticon-monitor"></span>	  -->
+							<img src="css/Hospital.png" alt="" />
+						</div>
+						<h5><a href="hms.html">HMS</a></h5>
+						
+						<div class="text"></div>
+						<a href="hms.html"  class="arrow flaticon-long-arrow-pointing-to-the-right""></a>
+					</div>
+				</div>
+				<!-- <img loading="lazy" src="https://cdn.prod.website-files.com/65119239dcb94c20439755cf/675f4b9b0b158aa149f27ade_pika-1734298481757-1x%20(1).png" alt="" sizes="(max-width: 479px) 100vw, (max-width: 991px) 416px, (max-width: 1439px) 28vw, 405.3359375px" srcset="https://cdn.prod.website-files.com/65119239dcb94c20439755cf/675f4b9b0b158aa149f27ade_pika-1734298481757-1x%20(1)-p-500.png 500w, https://cdn.prod.website-files.com/65119239dcb94c20439755cf/675f4b9b0b158aa149f27ade_pika-1734298481757-1x%20(1)-p-800.png 800w, https://cdn.prod.website-files.com/65119239dcb94c20439755cf/675f4b9b0b158aa149f27ade_pika-1734298481757-1x%20(1)-p-1080.png 1080w, https://cdn.prod.website-files.com/65119239dcb94c20439755cf/675f4b9b0b158aa149f27ade_pika-1734298481757-1x%20(1).png 1616w" class="home-studies_slider-image" style="transform: translate3d(0px, 0px, 0px) scale3d(1, 1, 1) rotateX(0deg) rotateY(0deg) rotateZ(0deg) skew(0deg, 0deg); transform-style: preserve-3d;"> -->
+				<!-- Service Block -->
+				<div class="service-block col-lg-3 col-md-6 col-sm-12">
+					<div class="inner-box">
+						<div class="icon-box">
+							<!-- <span class="icon flaticon-monitor"></span> -->
+							<img src="css/Ecommerce.png" alt="" />
+						</div>
+						<h5><a href="ecommerce.htmll">ECOMM</a></h5>
+						<div class="text"></div>
+						<a href="ecommerce.html" class="arrow flaticon-long-arrow-pointing-to-the-right"></a>
+					</div>
+				</div>
+				
+				<!-- Service Block -->
+				<div class="service-block col-lg-3 col-md-6 col-sm-12">
+					<div class="inner-box">
+						<div class="icon-box">
+							<!-- <span class="icon flaticon-coding"></span> -->
+							<img src="css/Hotel.png" alt="" />
+						</div>
+						<h5><a href="hotelpos.html">HOTEL POS</a></h5>
+						<div class="text"></div>
+						<a href="hotelpos.html" class="arrow flaticon-long-arrow-pointing-to-the-right"></a>
+					</div>
+				</div>
+				
+				<!-- Service Block -->
+				<div class="service-block col-lg-3 col-md-6 col-sm-12">
+					<div class="inner-box">
+						<div class="icon-box">
+							<span class="icon flaticon-laptop"></span>
+							<img src="css/Gym.png" alt="" />
+						</div>
+						<h5><a href="gym.html">GYM</a></h5>
+						<div class="text"></div>
+						<a href="gym.html" class="arrow flaticon-long-arrow-pointing-to-the-right"></a>
+					</div>
+				</div>
+				
+			</div>
+		</div>
+	</section>
+	<!-- End Services Section -->
+	
+	<!-- Services Section Two -->
+	<section class="services-section-two margin-top">
+		<div class="auto-container">
+			<div class="upper-box">
+				<div class="icon-one" style="background-image: url(images/icons/icon-1.png)"></div>
+				<div class="icon-two" style="background-image: url(images/icons/icon-2.png)"></div>
+				<div class="icon-three" style="background-image: url(images/icons/icon-3.png)"></div>
+				<!-- Sec Title -->
+				<div class="sec-title light centered">
+					<!-- <div class="title"><h2>What we do</h2></div> -->
+					<h2 class="blinking">What we do</h2>
+						<!-- <h2 class="blinking">What we do</h2> -->
+					<!-- <h2>We deal with the aspects of <br> professional IT Services</h2> -->
+				</div>
+			</div>
+			<div class="inner-container">
+				<div class="row clearfix">
+					
+					<!-- Service Block Two -->
+					<div class="service-block-two col-lg-4 col-md-6 col-sm-12">
+						<div class="inner-box wow fadeInLeft" data-wow-delay="0ms" data-wow-duration="1500ms">
+							<div class="shape-one"></div>
+							<div class="shape-two"></div>
+							<div class="icon-box">
+								<span class="icon flaticon-coding-1"></span>
+							</div>
+							<h5><a href="services-detail.html">Web Develpment</a></h5>
+							<div class="text">We carry more than just good coding skills. Our experience makes us stand out from other web development.</div>
+						</div>
+					</div>
+					
+					<!-- Service Block Two -->
+					<div class="service-block-two col-lg-4 col-md-6 col-sm-12">
+						<div class="inner-box wow fadeInUp" data-wow-delay="0ms" data-wow-duration="1500ms">
+							<div class="shape-one"></div>
+							<div class="shape-two"></div>
+							<div class="icon-box">
+								<span class="icon flaticon-mobile-app"></span>
+							</div>
+							<h5><a href="services-detail.html">Mobile Development</a></h5>
+							<div class="text">Create complex enterprise software, ensure reliable software integration, modernise your legacy system.</div>
+						</div>
+					</div>
+					
+					<!-- Service Block Two -->
+					<div class="service-block-two col-lg-4 col-md-6 col-sm-12">
+						<div class="inner-box wow fadeInRight" data-wow-delay="0ms" data-wow-duration="1500ms">
+							<div class="shape-one"></div>
+							<div class="shape-two"></div>
+							<div class="icon-box">
+								<span class="icon flaticon-computer"></span>
+							</div>
+							<h5><a href="services-detail.html">UI/UX Design</a></h5>
+							<div class="text">Build the product you need on time with an experienced team that uses a clear and effective design process.</div>
+						</div>
+					</div>
+					
+					<!-- Service Block Two -->
+					<div class="service-block-two col-lg-4 col-md-6 col-sm-12">
+						<div class="inner-box wow fadeInLeft" data-wow-delay="0ms" data-wow-duration="1500ms">
+							<div class="shape-one"></div>
+							<div class="shape-two"></div>
+							<div class="icon-box">
+								<span class="icon flaticon-web"></span>
+							</div>
+							<h5><a href="services-detail.html">QA & Testing</a></h5>
+							<div class="text">Turn to our experts to perform comprehensive, multi-stage testing and auditing of your software.</div>
+						</div>
+					</div>
+					
+					<!-- Service Block Two -->
+					<div class="service-block-two col-lg-4 col-md-6 col-sm-12">
+						<div class="inner-box wow fadeInUp" data-wow-delay="0ms" data-wow-duration="1500ms">
+							<div class="shape-one"></div>
+							<div class="shape-two"></div>
+							<div class="icon-box">
+								<span class="icon flaticon-monitor-2"></span>
+							</div>
+							<h5><a href="services-detail.html">Devops</a></h5>
+							<div class="text">Build, deploy, and scale applications faster with a DevOps strategy that aligns with your business goals..</div>
+						</div>
+					</div>
+					
+					<!-- Service Block Two -->
+					<div class="service-block-two col-lg-4 col-md-6 col-sm-12">
+						<div class="inner-box wow fadeInRight" data-wow-delay="0ms" data-wow-duration="1500ms">
+							<div class="shape-one"></div>
+							<div class="shape-two"></div>
+							<div class="icon-box">
+								<span class="icon flaticon-human-resources"></span>
+							</div>
+							<h5><a href="services-detail.html">Digital Marketing</a></h5>
+							<div class="text">Boost your online presence with SEO, social media, and paid advertising strategies tailored to your business..</div>
+						</div>
+					</div>
+					
+				</div>
+			</div>
+		</div>
+	</section>
+	<!-- End Services Section Two -->
+	
+	<!-- Call To Action Section -->
+	<!-- <section class="call-to-action-section" style="background-image: url(images/background/pattern-3.png)">
+		<div class="auto-container">
+			<div class="row clearfix">
+				<!-Heading Column -->
+				<!-- <div class="heading-column col-lg-8 col-md-12 col-sm-12">
+					<div class="inner-column">
+						<h2>Preparing For Your Business <br> Success With IT Solution</h2>
+					</div>
+				</div> -->
+				<!-- Button Column -->
+				<!-- <div class="button-column col-lg-4 col-md-12 col-sm-12">
+					<div class="inner-column">
+						<a href="contact.html" class="theme-btn btn-style-two"><span class="txt">Meet With Us</span></a>
+					</div>
+				</div>
+			</div>
+		</div>
+	</section> --> 
+	<section class="call-to-action-section">
+		<div class="auto-container py-5">
+			<div class="row clearfix">
+				<!-- Heading Column -->
+				<div class="heading-column col-lg-8 col-md-12 col-sm-12">
+					<div class="inner-column">
+						<h2>Preparing For Your Business <br> Success With IT Solution</h2>
+					</div>
+				</div>
+				<!-- Button Column -->
+				<div class="button-column col-lg-4 col-md-12 col-sm-12">
+					<div class="inner-column">
+						<a href="contact.html" class="theme-btn btn-style-two">
+							<span class="txt">Meet With Us</span>
+						</a>
+					</div>
+				</div>
+			</div>
+		</div>
+	
+		<!-- Wave Effect -->
+		<div class="wave-container ">
+			<svg class="waves" xmlns="http://www.w3.org/2000/svg" viewBox="0 24 150 28" preserveAspectRatio="none">
+				<defs>
+					<path id="gentle-wave" d="M-160 44c30 0 58-18 88-18s 58 18 88 18 58-18 88-18 58 18 88 18v44h-352z" />
+				</defs>
+				<g class="wave-animation">
+					<use xlink:href="#gentle-wave" x="30" y="0" fill="rgba(255, 255, 255, 0.5)" />
+					<use xlink:href="#gentle-wave" x="30" y="3" fill="rgba(255, 255, 255, 0.3)" />
+					<use xlink:href="#gentle-wave" x="30" y="5" fill="rgba(255, 255, 255, 0.1)" />
+				</g>
+			</svg>
+		</div>
+	</section>
+	
+	<!-- End Call To Action Section -->
+	
+	<!-- Cases Section -->
+	
+	<!-- End Cases Section -->
+	
+	<!--Sponsors Section-->
+	<section class="sponsors-section">
+		<div class="auto-container1">
+			
+			<div class="carousel-outer">
+                <!--Sponsors Slider-->
+                <ul class="sponsors-carousel owl-carousel owl-theme">
+                    <li><div class="image-box"><a href="#"><img src="images/clients/Frame 55888.png" alt=""></a></div></li>
+                    <li><div class="image-box"><a href="#"><img src="images/clients/Frame 55889.png" alt=""></a></div></li>
+                    <li><div class="image-box"><a href="#"><img src="images/clients/Frame 55890.png" alt=""></a></div></li>
+                    <li><div class="image-box"><a href="#"><img src="images/clients/Frame 55891.png" alt=""></a></div></li>
+					<li><div class="image-box"><a href="#"><img src="images/clients/Frame 55892.png" alt=""></a></div></li>
+                    <li><div class="image-box"><a href="#"><img src="images/clients/Frame 55893.png" alt=""></a></div></li>
+                    <li><div class="image-box"><a href="#"><img src="images/clients/Frame 55894.png" alt=""></a></div></li>
+                    <li><div class="image-box"><a href="#"><img src="images/clients/Frame 55895.png" alt=""></a></div></li>
+					<li><div class="image-box"><a href="#"><img src="images/clients/Frame 55896.png" alt=""></a></div></li>
+                    <li><div class="image-box"><a href="#"><img src="images/clients/Frame 55897.png" alt=""></a></div></li>
+					<li><div class="image-box"><a href="#"><img src="images/clients/Frame 55898.png" alt=""></a></div></li>
+                    <li><div class="image-box"><a href="#"><img src="images/clients/Frame 55899.png" alt=""></a></div></li>
+                    <li><div class="image-box"><a href="#"><img src="images/clients/Frame 55900.png" alt=""></a></div></li>
+                    <li><div class="image-box"><a href="#"><img src="images/clients/Frame 55901.png" alt=""></a></div></li>
+					<li><div class="image-box"><a href="#"><img src="images/clients/Frame 55902.png" alt=""></a></div></li>
+                </ul>
+            </div>
+			
+		</div>
+	</section>
+	<!--End Sponsors Section-->
+	
+	<!-- Testimonial Section -->
+	<section class="testimonial-section  squarebox">
+		<div class="auto-container">
+			<!-- Sec Title -->
+			<div class="sec-title">
+				<div class="clearfix text-center">
+					
+						<!-- <div class="title">LATEST CASE STUDIES</div> -->
+						<h2>Testimonials</h2>
+						<div ><h2>We support you across the entire software development</h2></div>.
+					 
+					<!-- <div class="pull-right">
+						<div class="text">Our goal is to help our companies maintain or achieve best- in-class <br> positions in their respective industries and our team works.</div>
+					</div> -->
+				</div>
+			</div>
+			<div class="testimonial-carousel owl-carousel owl-theme ">
+				
+				<!-- Testimonial Block -->
+				<div class="testimonial-block">
+					<div class="inner-box " style="background-image: url(images/background/pattern-4.png)">
+						<div class="upper-box">
+							<div class="icon">
+								<img src="images/Brand.png" alt="" />
+							</div>
+							<h4>Brand Partner</h4>
+							<div class="designation">Brand Partner</div>
+						</div>
+						<div class="text">"Brand Partner 
+							Been working with them for years. Have contacted them multiple times with different queries; good team with great intellect.."</div>
+					</div>
+				</div>
+				
+				<!-- Testimonial Block -->
+				<div class="testimonial-block">
+					<div class="inner-box" style="background-image: url(images/background/pattern-4.png)">
+						<div class="upper-box">
+							<div class="icon">
+								<img src="images/Pugal.png" alt="" />
+							</div>
+							<h4>Pugal Event</h4>
+							<div class="designation">Pugal Event</div>
+						</div>
+						<div class="text">"Pugal Event 
+							Works like a charm. I love the case of the app and would highly recomended to everyone!."</div>
+					</div>
+				</div>
+				
+				<!-- Testimonial Block -->
+				<div class="testimonial-block">
+					<div class="inner-box" style="background-image: url(images/background/pattern-4.png)">
+						<div class="upper-box">
+							<div class="icon">
+								<img src="images/Aari.png" alt="" />
+							</div>
+							<h4>Aari World</h4>
+							<div class="designation">Aari World</div>
+						</div>
+						<div class="text">"Aari World 
+							just wanted to share a quick note and et you know that you guys do a really good job. I am glad I decided to work with you really great how easy your websites are to update and manage. I don't have any problem at all!."</div>
+					</div>
+				</div>
+				
+				<!-- Testimonial Block -->
+				<div class="testimonial-block">
+					<div class="inner-box" style="background-image: url(images/background/pattern-4.png)">
+						<div class="upper-box">
+							<div class="icon">
+								<img src="images/Smileit.png" alt="" />
+							</div>
+							<h4>Smilelt</h4>
+							<div class="designation">Smileit</div>
+						</div>
+						<div class="text">"Smilelt 
+							Their UI/UX designs and their ability to creatively solve challenges from a visual perspective are outstanding.!."</div>
+					</div>
+				</div>
+				
+				<!-- Testimonial Block -->
+				<div class="testimonial-block">
+					<div class="inner-box" style="background-image: url(images/background/pattern-4.png)">
+						<div class="upper-box">
+							<div class="icon">
+								<img src="images/benfield.png" alt="" />
+							</div>
+							<h4>Benfield</h4>
+							<div class="designation">Benfield</div>
+						</div>
+						<div class="text">"As the small business owner, Ideaux has allowed me to have the confidence I am building a good website at a very reasonable rate.!."</div>
+					</div>
+				</div>
+				
+				<!-- Testimonial Block -->
+				<!-- <div class="testimonial-block">
+					<div class="inner-box" style="background-image: url(images/background/pattern-4.png)">
+						<div class="upper-box">
+							<div class="icon">
+								<img src="images/resource/testimonial-icon-2.png" alt="" />
+							</div>
+							<h4>Figma Skills</h4>
+							<div class="designation">Client of Company</div>
+						</div>
+						<div class="text">"Very well thought out and articulate communication. Clear milestones, deadlines and fast work. Patience. Infinite patience. No shortcuts. Even if the client is being careless. The best part...always solving problems with great original ideas!."</div>
+					</div>
+				</div> -->
+				
+			</div>
+			
+			<div class="lower-text">More than 300+ customers share their thoughts to us. . . 
+				<!-- <a href="testimonial.html">Read All Reviews</a> -->
+			</div>
+			
+		</div>
+	</section>
+	<!-- End Testimonial Section -->
+	<!-- <div class="owl-carousel">
+		<div class="item"><img src="images/logo1.png" alt="Brand 1"></div>
+		<div class="item"><img src="images/logo2.png" alt="Brand 2"></div>
+		<div class="item"><img src="images/logo3.png" alt="Brand 3"></div>
+		<div class="item"><img src="images/logo4.png" alt="Brand 4"></div>
+	</div> -->
+	
+	<!-- Technology Section -->
+	<section class="technology-section" >
+		<!-- <div class="pattern-layer-one" style="background-image: url(images/background/pattern-5.png)"></div>
+		<div class="pattern-layer-two" style="background-image: url(images/background/pattern-6.png)"></div> -->
+		<div class="auto-container">
+			<div class="row clearfix">
+				<!-- Title Column -->
+				<div class="title-column col-lg-5 col-md-12 col-sm-12">
+					<div class="inner-column">
+						<!-- Sec Title -->
+						<div class="sec-title light">
+							<div class="title">TECHNOLOGY STACK</div>
+							<h2>We are expert in</h2>
+							<div class="mt-4 col-sm-10"><p>A Technology Stack is a combination of programming languages, frameworks, and tools used to develop a software application. It includes the frontend (React, Angular, or Vue for UI), backend (Node.js, Django, or Spring Boot for server-side logic), and databases (MySQL, PostgreSQL, or MongoDB for data storage). Additionally, DevOps tools like Docker, Kubernetes, and cloud services (AWS, Google Cloud) ensure deployment, scalability, and security.</p></div>
+						</div>
+					</div>
+				</div>
+				<!-- Blocks Column -->
+				<div class="blocks-column col-lg-7 col-md-12 col-sm-12">
+					<div class="inner-column">
+						<div class="row clearfix">
+							
+							<!-- Technology Block -->
+							<div class="technology-block col-lg-4 col-md-6 col-sm-12">
+								<div class="inner-box h-100">
+									<a href="services-detail.html#web-development" class="overlay-link"></a>
+									<div class="icon-box">
+										<span class="flaticon-coding-2"></span>
+									</div>
+									<h6>WEB</h6>
+								</div>
+							</div>
+							
+							<!-- Technology Block -->
+							<div class="technology-block col-lg-4 col-md-6 col-sm-12">
+								<div class="inner-box h-100">
+									<a href="services-detail.html#app-development" class="overlay-link"></a>
+									<div class="icon-box">
+										<span class="flaticon-android"></span>
+									</div>
+									<h6>ANDROID</h6>
+								</div>
+							</div>
+							
+							<!-- Technology Block -->
+							<div class="technology-block col-lg-4 col-md-6 col-sm-12">
+								<div class="inner-box h-100">
+									<a href="services-detail.html#app-development" class="overlay-link"></a>
+									<div class="icon-box">
+										<span class="flaticon-apple"></span>
+									</div>
+									<h6>IOS</h6>
+								</div>
+							</div>
+							
+							<!-- Technology Block -->
+							<div class="technology-block col-lg-4 col-md-6 col-sm-12">
+								<div class="inner-box h-100">
+									<a href="services-detail.html#devops" class="overlay-link"></a>
+									<div class="icon-box">
+										<span class="flaticon-iot"></span>
+									</div>
+									<h6>DEVOPS</h6>
+								</div>
+							</div>
+							
+							<!-- Technology Block -->
+							<div class="technology-block col-lg-4 col-md-6 col-sm-12">
+								<div class="inner-box h-100">
+									<a href="services-detail.html#qa-testing" class="overlay-link"></a>
+									<div class="icon-box">
+										<span class="flaticon-smartband"></span>
+									</div>
+									<h6>UI/UX Design</h6>
+								</div>
+							</div>
+							
+							<!-- Technology Block -->
+							<div class="technology-block col-lg-4 col-md-6 col-sm-12">
+								<div class="inner-box h-100">
+									<a href="services-detail.html#digital-marketingl" class="overlay-link"></a>
+									<div class="icon-box">
+										<span class="flaticon-tv"></span>
+									</div>
+									<h6>DIGITAL MARKETING</h6>
+								</div>
+							</div>
+							
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+	</section>
+	<!-- End Technology Section -->
+	
+	<!-- Team Section -->
+	<!-- <section class="team-section" style="background-image: url(images/background/2.jpg)">
+		<div class="auto-container">
+			
+			<div class="sec-title">
+				<div class="clearfix">
+					<div class="pull-left">
+						<div class="title">OUR DEDICATED TEAM</div>
+						<h2>We have number <br> of Expert Team Member</h2>
+					</div>
+					<div class="pull-right">
+						<div class="text">Our goal is to help our companies maintain or achieve best- in-class <br> positions in their respective industries and our team works.</div>
+					</div>
+				</div>
+			</div>
+			<div class="clearfix">
+				
+			
+				<div class="team-block col-lg-3 col-md-6 col-sm-12">
+					<div class="inner-box">
+						<div class="image">
+							<a href="team-detail.html"><img src="images/resource/team-1.jpg" alt="" /></a>
+						</div>
+						<div class="lower-box">
+						
+							<ul class="social-box">
+								<li><a href="#" class="fa fa-facebook-f"></a></li>
+								<li><a href="#" class="fa fa-twitter"></a></li>
+								<li><a href="#" class="fa fa-dribbble"></a></li>
+							</ul>
+							<div class="content">
+								<h5><a href="team-detail.html">Jennifer Garcia</a></h5>
+								<div class="designation">Project Director</div>
+							</div>
+						</div>
+					</div>
+				</div>
+				
+			
+				<div class="team-block col-lg-3 col-md-6 col-sm-12">
+					<div class="inner-box">
+						<div class="image">
+							<a href="team-detail.html"><img src="images/resource/team-2.jpg" alt="" /></a>
+						</div>
+						<div class="lower-box">
+						
+							<ul class="social-box">
+								<li><a href="#" class="fa fa-facebook-f"></a></li>
+								<li><a href="#" class="fa fa-twitter"></a></li>
+								<li><a href="#" class="fa fa-dribbble"></a></li>
+							</ul>
+							<div class="content">
+								<h5><a href="team-detail.html">Robert Liam</a></h5>
+								<div class="designation">Web Developer</div>
+							</div>
+						</div>
+					</div>
+				</div>
+				
+				
+				<div class="team-block col-lg-3 col-md-6 col-sm-12">
+					<div class="inner-box">
+						<div class="image">
+							<a href="team-detail.html"><img src="images/resource/team-3.jpg" alt="" /></a>
+						</div>
+						<div class="lower-box">
+						
+							<ul class="social-box">
+								<li><a href="#" class="fa fa-facebook-f"></a></li>
+								<li><a href="#" class="fa fa-twitter"></a></li>
+								<li><a href="#" class="fa fa-dribbble"></a></li>
+							</ul>
+							<div class="content">
+								<h5><a href="team-detail.html">Jassica Ethan</a></h5>
+								<div class="designation">Project Manager</div>
+							</div>
+						</div>
+					</div>
+				</div>
+				
+			
+				<div class="team-block col-lg-3 col-md-6 col-sm-12">
+					<div class="inner-box">
+						<div class="image">
+							<a href="team-detail.html"><img src="images/resource/team-4.jpg" alt="" /></a>
+						</div>
+						<div class="lower-box">
+							
+							<ul class="social-box">
+								<li><a href="#" class="fa fa-facebook-f"></a></li>
+								<li><a href="#" class="fa fa-twitter"></a></li>
+								<li><a href="#" class="fa fa-dribbble"></a></li>
+							</ul>
+							<div class="content">
+								<h5><a href="team-detail.html">Adaim Mrala</a></h5>
+								<div class="designation">IT Service Officer</div>
+							</div>
+						</div>
+					</div>
+				</div>
+				
+			</div>
+		</div>
+	</section> -->
+	<div class="owl-slider">
+		<div id="carousel" class="owl-carousel">
+			<div class="item">
+				<img src="https://cdn.pixabay.com/photo/2021/03/13/10/23/hut-6091451_1280.jpg" alt="1000X1000">
+			</div>
+			<div class="item">
+				<img src="https://cdn.pixabay.com/photo/2020/02/04/06/16/watercolour-4817390_960_720.jpg" alt="">
+			</div>
+			<div class="item">
+				<img src="https://cdn.pixabay.com/photo/2021/03/13/10/23/hut-6091451_1280.jpg" alt="">
+			</div>
+			<div class="item">
+				<img src="https://cdn.pixabay.com/photo/2020/02/04/06/16/watercolour-4817390_960_720.jpg" alt="">
+			</div>
+			  <div class="item">
+				<img src="https://cdn.pixabay.com/photo/2021/03/13/10/23/hut-6091451_1280.jpg" alt="">
+			</div>
+			<div class="item">
+				<img src="https://cdn.pixabay.com/photo/2020/02/04/06/16/watercolour-4817390_960_720.jpg" alt="">
+			</div>
+			<div class="item">
+				<img src="https://cdn.pixabay.com/photo/2021/03/13/10/23/hut-6091451_1280.jpg" alt="">
+			</div>
+			<div class="item">
+				<img src="https://cdn.pixabay.com/photo/2020/02/04/06/16/watercolour-4817390_960_720.jpg" alt="">
+			</div>
+			  <div class="item">
+				<img src="https://cdn.pixabay.com/photo/2021/03/13/10/23/hut-6091451_1280.jpg" alt="">
+			</div>
+			<div class="item">
+				<img src="https://cdn.pixabay.com/photo/2020/02/04/06/16/watercolour-4817390_960_720.jpg" alt="">
+			</div>
+		</div>
+		</div>
+	
+	<!-- News Section -->
+	<!-- <section class="news-section">
+		<div class="auto-container">
+			
+			<div class="sec-title centered">
+				
+				<h2>Testimonials</h2>
+			</div>
+			<div class="row clearfix">
+				
+				
+				<div class="news-block col-lg-4 col-md-6 col-sm-12">
+					<div class="inner-box wow fadeInLeft" data-wow-delay="0ms" data-wow-duration="1500ms">
+						<div class="image">
+							<a href="news-detail.html"><img src="images/resource/news-1.jpg" alt="" /></a>
+						</div>
+						
+					</div>
+				</div>
+				
+				
+				<div class="news-block col-lg-4 col-md-6 col-sm-12">
+					<div class="inner-box wow fadeInUp" data-wow-delay="0ms" data-wow-duration="1500ms">
+						<div class="image">
+							<a href="news-detail.html"><img src="images/resource/news-2.jpg" alt="" /></a>
+						</div>
+						
+					</div>
+				</div>
+				
+				
+				<div class="news-block col-lg-4 col-md-6 col-sm-12">
+					<div class="inner-box wow fadeInRight" data-wow-delay="0ms" data-wow-duration="1500ms">
+						<div class="image">
+							<a href="news-detail.html"><img src="images/resource/news-3.jpg" alt="" /></a>
+						</div>
+						
+					</div>
+				</div>
+				
+			</div>
+		</div>
+	</section> -->
+	
+	
+	<!-- Main Footer -->
+    <footer class="main-footer">
+		<div class="pattern-layer-one" style="background-image: url(images/background/pattern-7.png)"></div>
+		<div class="pattern-layer-two" style="background-image: url(images/background/pattern-8.png)"></div>
+		<!--Waves end-->
+    	<div class="auto-container">
+        	<!--Widgets Section-->
+            <div class="widgets-section">
+            	<div class="row clearfix">
+                	
+                    <!-- Column -->
+                    <div class="big-column col-lg-12 col-md-12 col-sm-12">
+						<div class="row clearfix">
+						
+                        	<!-- Footer Column -->
+                            <div class="footer-column col-lg-5 col-md-6 col-sm-12">
+                                <div class="footer-widget logo-widget">
+									<div class="logo">
+										<a href="index.html"><img src="Frame 55879.png" alt="" /></a>
+									</div>
+									<div class="text">We are the best world Information Technology Company. Providing the highest quality in hardware & Network solutions. About more than 2 years of experience in this field.</div>
+									<!-- Social Box -->
+									<ul class="social-box">
+										<li><a href="#" class="fa fa-facebook-f"></a></li>
+										<li><a href="#" class="fa fa-linkedin"></a></li>
+										<li><a href="#" class="fa fa-twitter"></a></li>
+										<li><a href="#" class="fa fa-google"></a></li>
+									</ul>
+								</div>
+							</div>
+							
+							<!-- Footer Column -->
+                            <div class="footer-column col-lg-3 col-md-6 col-sm-12">
+                                <div class="footer-widget links-widget">
+									<h5>Quick Links</h5>
+									<ul class="list-link">
+										<li><a href="">Managed IT services</a></li>
+										<li><a href="">Cloud Services</a></li>
+										<li><a href="">IT support & helpdesk</a></li>
+										<li><a href="">Cyber security</a></li>
+										<li><a href="">Custom Software</a></li>
+										<li><a href="">Free Consultation</a></li>
+										<li><a href="">Our Business Growth</a></li>
+									</ul>
+								</div>
+							</div>
+							<!-- Footer Column -->
+							<div class="footer-column col-lg-4 col-md-6 col-sm-12">
+								<div class="footer-widget news-widget">
+									<div class="footer-widget contact-widget">
+										<h5>Contact Us</h5>
+										<ul>
+											<li>
+												<span class="icon flaticon-placeholder-2"></span>
+												<strong>Address</strong>
+												Nagercoil, TamilNadu, India
+											</li>
+											<li>
+												<span class="icon flaticon-phone-call"></span>
+												<strong>Phone</strong>
+												
+												<a href="tel:+786-875-864-75"> +91 8903220363 , +91 9629536388</a>
+											</li>
+											<li>
+												<span class="icon flaticon-email-1"></span>
+												<strong>E-Mail</strong>
+												<a href="mailto:support@globex.com">info@ideaux.in</a>
+											</li>
+										</ul>
+									</div>
+									<!-- <h5>Resent Post</h5> -->
+									<!-- Footer Column -->
+									<!-- <div class="widget-content">
+										<div class="post">
+											<div class="thumb"><a href="news-detail.html"><img src="images/resource/post-thumb-3.jpg" alt=""></a></div>
+											<h6><a href="news-detail.html">Define World Best IT Solution Technology</a></h6>
+											<span class="date">May 01, 2020</span>
+										</div>
+
+										<div class="post">
+											<div class="thumb"><a href="news-detail.html"><img src="images/resource/post-thumb-4.jpg" alt=""></a></div>
+											<h6><a href="news-detail.html">PHP Frameworks You Need To Use Anywhere</a></h6>
+											<span class="date">May 01, 2020</span>
+										</div>
+									</div> -->
+								</div>
+							</div>
+							
+						</div>
+					</div>
+					
+					<!-- Column -->
+                   
+					
+				</div>
+			</div>
+			
+			<!-- Footer Bottom -->
+			<div class="footer-bottom">
+				<div class="auto-container">
+					<div class="row clearfix">
+						<!-- Column -->
+						<div class="column col-lg-6 col-md-12 col-sm-12">
+							<div class="copyright">Copyright &copy; 2020 IdeauxTech. All Rights Reserved.</div>
+						</div>
+						<!-- Column -->
+						<div class="column col-lg-6 col-md-12 col-sm-12">
+							<ul class="footer-nav">
+								<li><a href="#">About Us</a></li>
+								<li><a href="#">Services</a></li>
+								<li><a href="#">Privacy</a></li>
+							</ul>
+						</div>
+					</div>
+				</div>
+			</div>
+			
+		</div>
+	</footer>
+	
+	
+</div>
+<!--End pagewrapper-->
+
+<!-- Color Palate / Color Switcher -->
+
+<div class="color-palate">
+    <div class="color-trigger">
+        <i class="fa fa-gear"></i>
+    </div>
+    <div class="color-palate-head">
+        <h6>Choose Your Color</h6>
+    </div>
+	
+	<div class="various-color clearfix">
+        <div class="colors-list">
+            <span class="palate default-color active" data-theme-file="css/color-themes/default-theme.css"></span>
+            <span class="palate green-color" data-theme-file="css/color-themes/green-theme.css"></span>
+            <span class="palate olive-color" data-theme-file="css/color-themes/olive-theme.css"></span>
+            <span class="palate orange-color" data-theme-file="css/color-themes/orange-theme.css"></span>
+            <span class="palate purple-color" data-theme-file="css/color-themes/purple-theme.css"></span>
+            <span class="palate teal-color" data-theme-file="css/color-themes/teal-theme.css"></span>
+            <span class="palate brown-color" data-theme-file="css/color-themes/brown-theme.css"></span>
+            <span class="palate redd-color" data-theme-file="css/color-themes/redd-color.css"></span>
+        </div>
+    </div>
+	
+	<ul class="rtl-version option-box"> <li class="rtl">RTL Version</li> <li>LTR Version</li> </ul>
+	
+    <a href="#" class="purchase-btn">Purchase now $17</a>
+    
+    <div class="palate-foo">
+        <span>You will find much more options for colors and styling in admin panel. This color picker is used only for demonstation purposes.</span>
+    </div>
+
+</div>
+
+<!-- Search Popup -->
+<div class="search-popup">
+	<button class="close-search style-two"><span class="flaticon-multiply"></span></button>
+	<button class="close-search"><span class="flaticon-up-arrow-1"></span></button>
+	<form method="post" action="blog.html">
+		<div class="form-group">
+			<input type="search" name="search-field" value="" placeholder="Search Here" required="">
+			<button type="submit"><i class="fa fa-search"></i></button>
+		</div>
+	</form>
+</div>
+<!-- End Header Search -->
+
+<!--Scroll to top-->
+<div class="scroll-to-top scroll-to-target" data-target="html"><span class="fa fa-arrow-up"></span></div>
+
+<script src="js/jquery.js"></script>
+<script src="js/popper.min.js"></script>
+<script src="js/bootstrap.min.js"></script>
+<script src="js/jquery.mCustomScrollbar.concat.min.js"></script>
+<script src="js/jquery.fancybox.js"></script>
+<script src="js/appear.js"></script>
+<script src="js/parallax.min.js"></script>
+<script src="js/tilt.jquery.min.js"></script>
+<script src="js/jquery.paroller.min.js"></script>
+<script src="js/owl.js"></script>
+<script src="js/wow.js"></script>
+<script src="js/nav-tool.js"></script>
+<script src="js/jquery-ui.js"></script>
+<script src="js/script.js"></script>
+<script src="js/color-settings.js"></script>
+<script>$(document).ready(function(){
+    let maxHeight = 0;
+    $(".squarebox .inner-box").each(function(){
+        maxHeight = Math.max(maxHeight, $(this).outerHeight());
+    });
+    $(".squarebox .inner-box").css("min-height", maxHeight + "px");
+});
+document.querySelectorAll('.service-block').forEach(el => {
+    el.onmouseover = null;
+    el.onmouseout = null;
+});
+
+</script>
+<!-- <script>$(document).ready(function(){
+    $(".sponsors-carousel").owlCarousel({
+        loop: true,  // Enable infinite loop
+        margin: 10,  // Adjust spacing between items
+        nav: true,   // Show navigation arrows
+        autoplay: true,  // Enable autoplay
+        autoplayTimeout: 2000,  // Adjust this for faster movement (2 seconds)
+        autoplayHoverPause: true,  // Pause on hover
+        smartSpeed: 600,  // Adjust speed of transition (milliseconds)
+        responsive:{
+            0:{ items:1 },
+            600:{ items:3 },
+            1000:{ items:5 }
+        }
+    });
+});
+</script> -->
+><!-- jQuery -->
+	<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+	<!-- Owl Carousel JS -->
+	<script src="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/owl.carousel.min.js"></script>
+	
+		<!-- <script>$(document).ready(function(){
+			$(".testimonial-carousel").owlCarousel({
+				items: 4,                // Show one item at a time on mobile
+				loop: true,              // Loop the carousel
+				margin: 30,              // Space between items
+				nav: false,               // Show navigation arrows
+				dots: false,              // Show navigation dots
+				autoplay: true, 
+				autoplaySpeed: 500,         // Auto-rotate the carousel
+				autoplayTimeout: 1200,   // Time between slides (5 seconds)
+				responsive: {
+					0: {
+						items: 1        // Show 2 items on tablet and up
+					},
+					600: {
+						items: 2        // Show 2 items on desktop
+					}
+				}
+			});
+		});</script> -->
+		
+		<!-- <script>// First, remove any existing Owl Carousel initialization
+			$(document).ready(function(){
+				// First, remove any existing Owl Carousel initialization
+				$(".carousel-outer").trigger('destroy.owl.carousel');
+				// Get the original content
+				var $carousel = $(".carousel-outer");
+				var $items = $carousel.children().clone();
+				// Create a wrapper for the continuous scroll effect
+				$carousel.wrapInner("<div class='scroll-content'></div>");
+				var $scrollContent = $carousel.find(".scroll-content");
+				// Clone items and add them to the end to create seamless loop
+				// We're duplicating the items multiple times to ensure no gaps
+				$scrollContent.append($items.clone());
+				$scrollContent.append($items.clone());
+				// Apply the animation
+				updateScrollSpeed(5);
+				// Function to control scroll speed
+				function updateScrollSpeed(speed) {
+				  $scrollContent.css("animation", "none");
+				  $scrollContent[0].offsetHeight; // Force reflow
+				  $scrollContent.css({
+					"animation": `scrollLeft ${100/speed}s linear infinite`
+				  });
+				}
+			  });</script> -->
+			  <script>$(document).ready(function() {
+				// Clear any existing setups
+				$(".carousel-outer").find(".scroll-content").contents().unwrap();
+				$("#carousel-animation-style").remove();
+				clearInterval(window.carouselInterval);
+				
+				// Get elements
+				var $carousel = $(".carousel-outer");
+				var $originalItems = $carousel.children();
+				
+				// Important: Calculate the exact width of all items BEFORE manipulating the DOM
+				var itemWidth = 0;
+				$originalItems.each(function() {
+				  itemWidth += $(this).outerWidth(true);
+				});
+				
+				// Create a new method to handle the scrolling manually
+				// This avoids issues with CSS animations
+				$carousel.html(''); // Clear carousel
+				
+				// Create two identical rows and add them to the carousel
+				var $row1 = $('<div class="scroll-row"></div>').append($originalItems.clone());
+				var $row2 = $('<div class="scroll-row"></div>').append($originalItems.clone());
+				
+				$carousel.append($row1);
+				$carousel.append($row2);
+				
+				// Style the container and rows
+				$carousel.css({
+				  "overflow": "hidden",
+				  "position": "relative",
+				  "width": "100%"
+				});
+				
+				$(".scroll-row").css({
+				  "display": "flex",
+				  "width": "max-content",
+				  "position": "absolute",
+				  "left": "0",
+				  "top": "0"
+				});
+				
+				// Position the second row right after the first one
+				$row2.css("left", itemWidth + "px");
+				
+				// Create a manual scroll function instead of CSS animation
+				var scrollPosition = 0;
+				// SPEED CONTROL: Adjust this value (1-10) - Higher = faster
+				var scrollSpeed = 3; 
+				
+				function scrollCarousel() {
+				  scrollPosition -= scrollSpeed;
+				  
+				  // When first row is completely scrolled out of view
+				  if (scrollPosition <= -itemWidth) {
+					scrollPosition = 0;
+					// Reset positions of both rows
+					$row1.css("left", "0");
+					$row2.css("left", itemWidth + "px");
+				  }
+				  
+				  // Apply the scroll position to both rows
+				  $row1.css("left", scrollPosition + "px");
+				  $row2.css("left", (scrollPosition + itemWidth) + "px");
+				}
+				
+				// Start the scrolling with requestAnimationFrame for smooth animation
+				function animateCarousel() {
+				  scrollCarousel();
+				  window.carouselAnimationFrame = requestAnimationFrame(animateCarousel);
+				}
+				
+				// Start the animation
+				window.carouselAnimationFrame = requestAnimationFrame(animateCarousel);
+				
+				// Expose function to change speed
+				window.changeCarouselSpeed = function(newSpeed) {
+				  scrollSpeed = newSpeed;
+				};
+			  });</script>
+			  <!-- <script>$(document).ready(function(){
+				// First, remove any existing Owl Carousel initialization
+				$(".carousel-outer").trigger('destroy.owl.carousel');
+				
+				// Get the original content
+				var $carousel = $(".carousel-outer");
+				var $items = $carousel.children().clone();
+				
+				// Calculate the total width of all items to ensure proper looping
+				var totalWidth = 0;
+				$items.each(function() {
+				  totalWidth += $(this).outerWidth(true);
+				});
+				
+				// Create a wrapper for the continuous scroll effect
+				$carousel.wrapInner("<div class='scroll-content'></div>");
+				var $scrollContent = $carousel.find(".scroll-content");
+				
+				// Make sure we have enough copies to cover at least 3x the viewport width
+				// This ensures no gaps during animation
+				var viewportWidth = $carousel.width();
+				var copies = Math.ceil((viewportWidth * 3) / totalWidth);
+				
+				// Clone items multiple times based on the calculated copies needed
+				for (var i = 0; i < copies; i++) {
+				  $scrollContent.append($items.clone());
+				}
+				
+				
+				
+				// Apply the animation
+				updateScrollSpeed(5);
+				
+				// Function to control scroll speed
+				function updateScrollSpeed(speed) {
+				  // First calculate the animation duration based on content width
+				  var contentWidth = $scrollContent.width();
+				  var duration = contentWidth / (speed * 20); // Adjust multiplier as needed
+				  
+				  $scrollContent.css("animation", "none");
+				  $scrollContent[0].offsetHeight; // Force reflow
+				  $scrollContent.css({
+					"animation": `scrollLeft ${duration}s linear infinite`
+				  });
+				}
+			  });</script> -->
+			  <!-- <script>$(document).ready(function() {
+				// First, stop any ongoing animations and reset
+				$(".carousel-outer").find(".scroll-content").stop();
+				$(".carousel-outer").find(".scroll-content").contents().unwrap();
+				
+				// Get the carousel and its items
+				var $carousel = $(".carousel-outer");
+				var $items = $carousel.children();
+				
+				// Create the scroll content wrapper
+				$carousel.wrapInner("<div class='scroll-content'></div>");
+				var $scrollContent = $carousel.find(".scroll-content");
+				
+				// Clone the items and append them (multiple times to ensure no gaps)
+				$scrollContent.append($items.clone());
+				$scrollContent.append($items.clone());
+				</script>
+			  <script>jQuery("#carousel").owlCarousel({
+				autoplay: true,
+				rewind: false, /* use rewind if you don't want loop */
+				margin: 20,
+				loop: true,
+				 /*
+				animateOut: 'fadeOut',
+				animateIn: 'fadeIn',
+				*/
+				responsiveClass: true,
+				autoHeight: true,
+				autoplayTimeout: 2000,
+				smartSpeed: 800,
+				nav: true,
+				navText: [
+				  '<svg width="50" height="50" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 512"><path d="M9.4 233.4c-12.5 12.5-12.5 32.8 0 45.3l192 192c12.5 12.5 32.8 12.5 45.3 0s12.5-32.8 0-45.3L77.3 256 246.6 86.6c12.5-12.5 12.5-32.8 0-45.3s-32.8-12.5-45.3 0l-192 192z"/></svg>',
+				  '<svg width="50" height="50" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 512"><!--!Font Awesome Free 6.6.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2024 Fonticons, Inc.--><path d="M310.6 233.4c12.5 12.5 12.5 32.8 0 45.3l-192 192c-12.5 12.5-32.8 12.5-45.3 0s-12.5-32.8 0-45.3L242.7 256 73.4 86.6c-12.5-12.5-12.5-32.8 0-45.3s32.8-12.5 45.3 0l192 192z"/></svg>'],
+				 <!-- responsive: {
+				  0: {
+					items: 1
+				  },
+			  
+				  600: {
+					items: 3
+				  },
+			  
+				  1024: {
+					items: 4
+				  },
+			  
+				  1366: {
+					items: 4
+				  }
+				}  -->
+			   <!-- });</script> --> -->
+			   <script src="https://cdnjs.cloudflare.com/ajax/libs/html5shiv/3.7.3/html5shiv.js"></script><
+			   <script src="js/respond.js"></script><
+			  
+</body>
+</html>
